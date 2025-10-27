@@ -5,6 +5,7 @@ inesta.speed(2)
 inesta.pensize(input("enter the pen size "))
 
 for i in range(6):
+    inesta.pensize(input("enter the pen size "))
     inesta.pencolor(color_list[i])
     inesta.forward(100)
     inesta.right(60)
